@@ -1,0 +1,75 @@
+.contenedor-externo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #121212;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cuadro-cronometro {
+  background: #1e1e24;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid #333;
+  width: 350px;
+
+  h3 {
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+}
+
+.display {
+  background: #2b2b36;
+  color: #00ffcc; 
+  font-size: 4.5rem;
+  font-weight: bold;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 0 auto 30px auto;
+  width: 140px;
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.3);
+  border: 2px solid #00ffcc;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+
+  button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    color: white;
+
+    &.btn-empezar {
+      background-color: #4CAF50;
+      &:hover { background-color: #45a049; transform: translateY(-2px); }
+    }
+
+    &.btn-pausar {
+      background-color: #ff9800; 
+      &:hover { background-color: #e68a00; transform: translateY(-2px); }
+    }
+
+    &.btn-reiniciar {
+      background-color: #f44336; 
+      &:hover { background-color: #da190b; transform: translateY(-2px); }
+    }
+    
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
